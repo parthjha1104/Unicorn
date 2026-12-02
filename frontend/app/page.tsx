@@ -40,7 +40,7 @@ export default function Home() {
     setLoading(true);
 
     try {
-      const apiResponse = await fetch("http://127.0.0.1:8000/chat", {
+      const apiResponse = await fetch(`${API_URL}/chat`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
