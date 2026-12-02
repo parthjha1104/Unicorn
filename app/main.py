@@ -7,11 +7,10 @@ app = FastAPI(
     version="0.1"
 )
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=[
-        "http://localhost:3000"
-    ],
+allow_origins=[
+    "http://localhost:3000",
+    "https://ntd-va-frontend.vercel.app"
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
